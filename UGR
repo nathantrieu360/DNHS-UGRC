@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Underground Rap Club</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0d0d0d;
+      color: white;
+    }
+
+    header {
+      background: black;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid #222;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #aaa;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to bottom, #000, #111);
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #bbb;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .section h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      border-left: 4px solid #ff0033;
+      padding-left: 10px;
+    }
+
+    .artists {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      border: 1px solid #222;
+      border-radius: 10px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+      border-color: #ff0033;
+    }
+
+    button {
+      background: #ff0033;
+      border: none;
+      padding: 12px 20px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #cc0029;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #666;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>UNDERGROUND RAP CLUB</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#artists">Artists</a>
+    <a href="#analytics">Analytics</a>
+    <a href="#join">Join</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Discover the Next Wave Before It Blows</h2>
+  <p>
+    We analyze underground rap like investors analyze startups — identifying
+    emerging artists before they go mainstream.
+  </p>
+</section>
+
+<section class="section" id="about">
+  <h3>About Us</h3>
+  <p>
+    The Underground Rap Club is more than just a music group — it's an analytics-driven
+    community. We track streaming growth, cultural momentum, and underground trends
+    to predict the next big artists before they hit festivals and charts.
+  </p>
+</section>
+
+<section class="section" id="artists">
+  <h3>Emerging Artists</h3>
+  <div class="artists">
+    <div class="card">
+      <h4>Artist 1</h4>
+      <p>Early-stage growth. Strong underground buzz.</p>
+    </div>
+    <div class="card">
+      <h4>Artist 2</h4>
+      <p>Rapid streaming increase. Viral potential.</p>
+    </div>
+    <div class="card">
+      <h4>Artist 3</h4>
+      <p>Niche sound with strong community backing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="analytics">
+  <h3>Our Analytics</h3>
+  <p>
+    We use data-driven methods inspired by statistics and market analysis:
+  </p>
+  <ul>
+    <li>Streaming trajectory tracking</li>
+    <li>Social media velocity analysis</li>
+    <li>Cultural momentum indicators</li>
+    <li>Early-stage artist identification</li>
+  </ul>
+</section>
+
+<section class="section" id="join">
+  <h3>Join the Club</h3>
+  <p>Be part of a community that finds trends before they happen.</p>
+  <button onclick="joinClub()">Join Now</button>
+</section>
+
+<footer>
+  <p>© 2026 Underground Rap Club</p>
+</footer>
+
+<script>
+  function joinClub() {
+    alert("Welcome to the Underground Rap Club. Stay ahead of the curve.");
+  }
+</script>
+
+</body>
+</html>
